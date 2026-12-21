@@ -3,7 +3,7 @@
 
 package:
   name: r-flownet
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 525f8bbce0c00e65f5d216c6ba2d13b0755fa405fd31596788ff57248c59a16c
 
 build:
-  number: 0
+  number: 1
   skip: true  # [win]
   rpaths:
     - lib/R/lib/
